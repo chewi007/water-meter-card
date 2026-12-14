@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.4.0 — Preview
+
+- Visual editor with entity selection, editable diagnostic sensors and display options.
+- Optional water and wastewater costs.
+- Dark/light rendered previews and editor screenshot; links to the original Qalcosonic electronics and enclosure projects.
+- Improved timestamp validation and handling of missing optional flow sensors.
+- Standalone Chromium checks passed; live Home Assistant validation pending.
+
+
 ## 0.3.0
 - First functional preview: SVG meter, optional consumption and diagnostics, report freshness, manual refresh.
 - YAML configuration; visual editor and statistics deferred.
