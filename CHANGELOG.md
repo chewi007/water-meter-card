@@ -1,3 +1,11 @@
+## v0.6.0
+
+- Automatically merge same-device diagnostics into existing configurations.
+- Display off as OK, on as ALARM, and missing states as Unknown.
+- Show compact key alarm indicators and localized Qalcosonic labels.
+- Native expansion panels and form controls in the editor.
+- Preserve manual diagnostic exclusions when automatic inclusion is disabled.
+
 # v0.5.0
 
 - Native searchable Home Assistant entity pickers with sensor-type filters.
