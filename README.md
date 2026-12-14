@@ -1,6 +1,6 @@
 # Water Meter Card
 
-Early preview **v0.4.0** — a compact, manufacturer-independent Home Assistant dashboard card for water meters. It complements the Energy Dashboard rather than replacing it.
+Early preview **v0.5.0** — a compact, manufacturer-independent Home Assistant dashboard card for water meters. It complements the Energy Dashboard rather than replacing it.
 
 ## Preview
 
@@ -30,13 +30,13 @@ Developed by [Matthias Schneiders](https://matthias-schneiders.com/) for his own
 
 ## Install via HACS
 
-Add this repository as a custom repository, category Dashboard, then download the card and reload the browser. The repository must be published first. Alternatively copy `water-meter-card.js` to `/config/www/` and register `/local/water-meter-card.js?v=0.3.0` as a JavaScript module under Settings → Dashboards → Resources.
+Add this repository as a custom repository, category Dashboard, then download the card and reload the browser. The repository must be published first. Alternatively copy `water-meter-card.js` to `/config/www/` and register `/local/water-meter-card.js?v=0.5.0` as a JavaScript module under Settings → Dashboards → Resources.
 
-Edit your dashboard → Add card → search for **Water Meter Card**. Select the total water meter sensor and optionally configure other measurements. Existing YAML configurations remain supported.
+Edit your dashboard → Add card → search for **Water Meter Card**. Select the total water meter sensor. Related sensors on the same registered device are automatically suggested when unambiguous. Use Auto-fill sensors to fill missing fields on an existing card. Existing manually configured values are preserved. Period helpers on other devices can be selected manually. Existing YAML configurations remain supported.
 
 ### Visual editor
 
-<img src="docs/editor-general.png" width="420" alt="Visual editor general settings" />
+The editor now uses native Home Assistant entity pickers with search and type filtering. The previous editor screenshot has been removed pending a live Home Assistant capture.
 
 The editor provides sections for general settings, measurements, display and freshness, diagnostics and optional costs. Add or remove individual binary sensors and provide German and English labels. No YAML is required for these settings.
 
@@ -63,4 +63,4 @@ Set `show_temperatures`, `show_battery`, `show_timestamp`, `show_refresh`, or `s
 
 ## Status / roadmap
 
-Pre-release. Browser fixture tests cover flow states, stale readings, refresh service dispatch and editor changes including adding/removing alarm sensors. Live Home Assistant editor integration and update through HACS still need testing. Automatic device discovery, optional historical charts and further design refinements remain planned. Not in the default HACS listing.
+Pre-release. Previous browser fixture tests cover card rendering. v0.5.0 adds native picker integration and registry-based discovery; live frontend verification is pending. Live Home Assistant editor integration and update through HACS still need testing. Broader device discovery, optional historical charts and further design refinements remain planned. Not in the default HACS listing.

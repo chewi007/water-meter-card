@@ -1,3 +1,11 @@
+# v0.5.0
+
+- Native searchable Home Assistant entity pickers with sensor-type filters.
+- Conservative same-device auto-fill and manual override.
+- Existing configuration retained; ambiguous matches left unselected.
+- Simplified editor layout.
+- Live Home Assistant validation pending.
+
 # Changelog
 
 ## v0.4.0 — Preview
