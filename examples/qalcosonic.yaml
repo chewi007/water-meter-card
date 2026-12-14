@@ -1,0 +1,57 @@
+type: custom:water-meter-card
+title: Wasser
+subtitle: Qalcosonic W1
+entity: sensor.qalcosonic_w1_nfc_reader_water_usage
+flow: sensor.qalcosonic_w1_nfc_reader_water_flow
+today: sensor.keller_qalcosonic_w1_fuxbau_wasserverbrauch_heute
+month: sensor.keller_qalcosonic_w1_fuxbau_wasserverbrauch_monatlich
+year: sensor.keller_qalcosonic_w1_fuxbau_wasserverbrauch_jahrlich
+battery: sensor.qalcosonic_w1_nfc_reader_battery_level
+water_temperature: sensor.qalcosonic_w1_nfc_reader_water_temperature
+external_temperature: sensor.qalcosonic_w1_nfc_reader_external_temperature
+refresh: button.qalcosonic_w1_nfc_reader_force_sensor_update
+poll_interval: 300
+# last_report: sensor.water_meter_last_report
+alarms:
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_leakage
+    label: Leckage
+    label_en: Leakage
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_pipe_is_cracked_burst
+    label: Rohrbruch
+    label_en: Burst
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_reverse_flow
+    label: Rückfluss
+    label_en: Reverse flow
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_freeze_alert
+    label: Frostgefahr
+    label_en: Freeze alert
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_low_battery_less_than_12_months_lifetime_left
+    label: Batteriewarnung
+    label_en: Low battery
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_calculator_s_hardware_failure_detected
+    label: Zählwerkfehler
+    label_en: Calculator hardware failure
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_hardware_failure_detected
+    label: Hardwarefehler
+    label_en: Hardware failure
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_software_failure_detected
+    label: Softwarefehler
+    label_en: Software failure
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_damage_of_meter_housing
+    label: Gehäusebeschädigung
+    label_en: Housing damage
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_flow_rate_is_greater_than_1_25xq4
+    label: Durchflussgrenzwert
+    label_en: Flow limit
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_no_consumption
+    label: Kein Verbrauch
+    label_en: No consumption
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_no_signal_the_flow_sensor_is_not_filled_with_water
+    label: Messrohr ohne Wasser
+    label_en: Empty flow sensor
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_optical_communication_temporarily_stopped
+    label: Kommunikationsunterbrechung
+    label_en: Communication stopped
+  - entity: binary_sensor.qalcosonic_w1_nfc_reader_reconfiguration_warning
+    label: Rekonfiguration
+    label_en: Reconfiguration
